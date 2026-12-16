@@ -1,0 +1,9 @@
+[server]
+# the file watcher inspects every loaded module and breaks the lazy import of transformers
+fileWatcherType = "none"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#4C72B0"

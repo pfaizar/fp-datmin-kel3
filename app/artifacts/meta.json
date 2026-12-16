@@ -1,0 +1,50 @@
+{
+ "data_id": "c7214e3c",
+ "texts": 26598,
+ "train": 21278,
+ "test": 5320,
+ "real": 20928,
+ "hoax": 5670,
+ "topics": [
+  "agama",
+  "bencana",
+  "ekonomi",
+  "hukum",
+  "kesehatan",
+  "lainnya",
+  "olahraga_hiburan",
+  "politik"
+ ],
+ "topic_counts": {
+  "politik": 19803,
+  "hukum": 1876,
+  "kesehatan": 1553,
+  "ekonomi": 1044,
+  "agama": 767,
+  "lainnya": 694,
+  "bencana": 445,
+  "olahraga_hiburan": 416
+ },
+ "representation": {
+  "label": "tfidf",
+  "topic": "e5"
+ },
+ "vectors": {
+  "label": "lsa",
+  "topic": "e5"
+ },
+ "resampling": {
+  "label": "SMOTE 0.5",
+  "topic": "random median"
+ },
+ "class_weight": {
+  "label": false,
+  "topic": false
+ },
+ "tag": {
+  "label": "lsa + SMOTE 0.5",
+  "topic": "e5 + random median"
+ },
+ "jev_cost": 0.9202911480000001,
+ "jev_median_confidence": 1.0
+}
