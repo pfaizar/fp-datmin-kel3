@@ -1,0 +1,22 @@
+# secrets
+.env
+
+# rebuilt by the notebook
+__pycache__/
+outputs/
+data/*
+!data/topic_labels.csv
+app/artifacts/gate*.csv
+
+# not part of the final project
+*.zip
+dataset/*
+!dataset/Cleaned/
+fp_v1.*
+fp_v2.*
+fp_v4.py
+convert.py
+*PLAN*.md
+Proposal.pdf
+diagram/
+.claude/
